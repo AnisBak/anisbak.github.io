@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anis Bakhtaoui · Android security and AI coding agents</title>
-  <meta name="description" content="Anis Bakhtaoui, software engineer working on Android reliability and security and on AI coding agents that propose tested fixes engineers review and approve. Building Perennial.">
+  <title>Anis Bakhtaoui · Android modernization and AI</title>
+  <meta name="description" content="Anis Bakhtaoui, software engineer working on modernizing Android apps: technical debt, dependency and build upgrades, and security, with AI agents whose changes are built, tested and approved by engineers.">
   <link rel="canonical" href="https://anisbak.github.io/">
   <meta name="google-site-verification" content="vFXPUJdHpjzQ8CmBnESHfXgUUZFMnch31bREm3OOfqs">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Anis Bakhtaoui">
-  <meta property="og:description" content="Android reliability and security · AI coding agents · building Perennial">
+  <meta property="og:description" content="Android modernization · technical debt · AI agents engineers can trust">
   <meta property="og:url" content="https://anisbak.github.io/">
   <script type="application/ld+json">
   {
@@ -19,58 +19,38 @@
     "jobTitle": "Software Engineer",
     "url": "https://anisbak.github.io/",
     "sameAs": ["https://github.com/AnisBak"],
-    "knowsAbout": ["Android", "Kotlin", "Mobile security", "OWASP MASVS", "AI coding agents", "Model Context Protocol"]
+    "knowsAbout": ["Software modernization", "Technical debt", "Android", "Kotlin", "Gradle", "Software architecture", "Workflow automation", "AI agents", "Mobile security"]
   }
   </script>
   <style>
-    :root { color-scheme: light dark; --fg: #1d2125; --muted: #5b636b; --accent: #2e7d4f; --bg: #fbfbf9; --card: #ffffff; --line: #e3e5e1; }
-    @media (prefers-color-scheme: dark) { :root { --fg: #e6e8e6; --muted: #9aa39e; --accent: #6fcf97; --bg: #121513; --card: #191d1a; --line: #2a302c; } }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
-    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 8px; }
-    .tagline { color: var(--muted); font-size: 1.1rem; margin: 0 0 20px; }
-    h2 { font-size: 1.15rem; margin: 44px 0 12px; letter-spacing: .02em; }
+    :root { color-scheme: light dark; --fg: #1d2125; --muted: #5b636b; --accent: #2e7d4f; --bg: #fbfbf9; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e6e8e6; --muted: #9aa39e; --accent: #6fcf97; --bg: #121513; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 680px; margin: 0 auto; padding: 72px 24px; }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 6px; }
+    .tagline { color: var(--muted); margin: 0 0 36px; }
+    p { margin: 0 0 20px; }
     a { color: var(--accent); }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 14px 0; }
-    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
-    .label { display: inline-block; font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; margin-left: 6px; vertical-align: 2px; }
-    ul { padding-left: 20px; margin: 8px 0 0; }
-    li { margin: 4px 0; }
-    .tags { color: var(--muted); font-size: .95rem; }
+    .tags { color: var(--muted); font-size: .95rem; margin-top: 36px; }
     footer { margin-top: 56px; color: var(--muted); font-size: .9rem; }
   </style>
 </head>
 <body>
 <main>
   <h1>Anis Bakhtaoui</h1>
-  <p class="tagline">Software engineer · Android reliability and security · AI coding agents</p>
-  <p>I build tools that keep Android apps secure and up to date, and AI coding agents that propose tested fixes, which engineers review and approve before anything is merged.</p>
-  <p><a href="https://github.com/AnisBak">GitHub: AnisBak</a></p>
+  <p class="tagline">Software engineer · Android modernization · AI</p>
 
-  <h2>Currently building</h2>
-  <div class="card">
-    <h3>Perennial <span class="label">private, in development</span></h3>
-    <p>An Android modernization and reliability platform.</p>
-    <ul>
-      <li><strong>Scanner:</strong> a Gradle plugin with security checks mapped to OWASP MASVS (manifest, network, storage, secrets, build settings), vulnerable and outdated dependencies, Google Play target-API deadlines and Android Lint results, reported as JSON, SARIF and HTML.</li>
-      <li><strong>Fix agent:</strong> an MCP server with deterministic Android tools (version bumps, usage search, binary API diffs, verify). The agent posts a plan, waits for approval, and opens a draft pull request only after the build, unit tests and a re-scan pass.</li>
-      <li><strong>Hosted service:</strong> a GitHub App that runs the fix agent on self-hosted Claude Managed Agents workers with warm Android builds, with no files in the app's repository; approval and path rules are enforced in code.</li>
-    </ul>
-  </div>
+  <p>I work on modernizing Android apps: paying down technical debt, upgrading dependencies and build tooling, and hardening security, while the product keeps shipping.</p>
 
-  <h2>Open source</h2>
-  <div class="card">
-    <h3><a href="https://github.com/AnisBak/posguard">posguard</a></h3>
-    <p>An open-source Android toolkit that protects merchant apps built around certified payment engines: integrity signals, an outage-safe ledger and scrubbed telemetry. Kotlin.</p>
-  </div>
-  <div class="card">
-    <h3><a href="https://github.com/AnisBak/ppo-vs-sac">ppo-vs-sac</a></h3>
-    <p>A controlled comparison of PPO and a from-scratch SAC on MuJoCo locomotion tasks. Python, reinforcement learning.</p>
-  </div>
+  <p>More and more of that work is done with AI. I focus on making it trustworthy: agents that plan a change, make it with deterministic tools, and prove it with a build, tests and a security re-scan before an engineer approves it.</p>
 
-  <h2>Focus areas</h2>
-  <p class="tags">Kotlin · Android · Gradle · OWASP Mobile Top 10 and MASVS · Model Context Protocol · AI agents · GitHub Apps and Actions</p>
+  <p>I'm building this as <strong>Perennial</strong>, a modernization and reliability platform for Android, currently in private development.</p>
+
+  <p>I care about architecture that stays easy to change, automation that takes routine work out of engineering workflows, and mobile security grounded in OWASP MASVS.</p>
+
+  <p class="tags">Kotlin · Android · Gradle · Software architecture · Workflow automation · AI agents</p>
+
+  <p><a href="https://github.com/AnisBak">GitHub</a></p>
 
   <footer>© 2026 Anis Bakhtaoui</footer>
 </main>
