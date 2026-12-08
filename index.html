@@ -23,15 +23,20 @@
   }
   </script>
   <style>
-    :root { color-scheme: light dark; --fg: #1d2125; --muted: #5b636b; --accent: #2e7d4f; --bg: #fbfbf9; }
-    @media (prefers-color-scheme: dark) { :root { --fg: #e6e8e6; --muted: #9aa39e; --accent: #6fcf97; --bg: #121513; } }
-    body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-    main { max-width: 680px; margin: 0 auto; padding: 72px 24px; }
-    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 6px; }
-    .tagline { color: var(--muted); margin: 0 0 36px; }
-    p { margin: 0 0 20px; }
+    :root { color-scheme: light dark; --fg: #1d2125; --muted: #5b636b; --accent: #2e7d4f; --bg: #fbfbf9; --card: #ffffff; --line: #e3e5e1; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e6e8e6; --muted: #9aa39e; --accent: #6fcf97; --bg: #121513; --card: #191d1a; --line: #2a302c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 8px; }
+    .tagline { color: var(--muted); font-size: 1.1rem; margin: 0 0 20px; }
+    h2 { font-size: 1.15rem; margin: 44px 0 12px; letter-spacing: .02em; }
     a { color: var(--accent); }
-    .tags { color: var(--muted); font-size: .95rem; margin-top: 36px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 22px; margin: 14px 0; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; }
+    .label { display: inline-block; font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; margin-left: 6px; vertical-align: 2px; }
+    .tags { color: var(--muted); font-size: .95rem; }
     footer { margin-top: 56px; color: var(--muted); font-size: .9rem; }
   </style>
 </head>
@@ -39,18 +44,31 @@
 <main>
   <h1>Anis Bakhtaoui</h1>
   <p class="tagline">Software engineer · Android modernization · AI</p>
+  <p>I modernize Android apps while they keep shipping. More and more of that work is done with AI, and my focus is making it trustworthy enough for engineers to rely on.</p>
+  <p><a href="https://github.com/AnisBak">GitHub: AnisBak</a></p>
 
-  <p>I work on modernizing Android apps: paying down technical debt, upgrading dependencies and build tooling, and hardening security, while the product keeps shipping.</p>
+  <h2>What I work on</h2>
+  <div class="card">
+    <h3>Modernization</h3>
+    <p>Paying down technical debt: upgrading dependencies and build tooling, retiring deprecated APIs, and hardening security against OWASP MASVS, in small steps that don't stop the product.</p>
+  </div>
+  <div class="card">
+    <h3>AI changes engineers can trust</h3>
+    <p>Agents that plan a change, make it with deterministic tools, and prove it with a build, tests and a security re-scan before an engineer approves it.</p>
+  </div>
+  <div class="card">
+    <h3>Architecture and automation</h3>
+    <p>Architecture that stays easy to change, and automation that takes routine work out of engineering workflows.</p>
+  </div>
 
-  <p>More and more of that work is done with AI. I focus on making it trustworthy: agents that plan a change, make it with deterministic tools, and prove it with a build, tests and a security re-scan before an engineer approves it.</p>
+  <h2>Currently building</h2>
+  <div class="card">
+    <h3>Perennial <span class="label">private, in development</span></h3>
+    <p>A modernization and reliability platform for Android that brings these ideas together.</p>
+  </div>
 
-  <p>I'm building this as <strong>Perennial</strong>, a modernization and reliability platform for Android, currently in private development.</p>
-
-  <p>I care about architecture that stays easy to change, automation that takes routine work out of engineering workflows, and mobile security grounded in OWASP MASVS.</p>
-
-  <p class="tags">Kotlin · Android · Gradle · Software architecture · Workflow automation · AI agents</p>
-
-  <p><a href="https://github.com/AnisBak">GitHub</a></p>
+  <h2>Focus areas</h2>
+  <p class="tags">Kotlin · Android · Gradle · Software architecture · Workflow automation · AI agents · Mobile security</p>
 
   <footer>© 2026 Anis Bakhtaoui</footer>
 </main>
