@@ -1,35 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anis Bakhtaoui · Android security and AI coding agents</title>
+  <meta name="description" content="Anis Bakhtaoui, software engineer working on Android reliability and security and on AI coding agents that propose tested fixes engineers review and approve. Building Perennial.">
+  <link rel="canonical" href="https://anisbak.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Anis Bakhtaoui">
+  <meta property="og:description" content="Android reliability and security · AI coding agents · building Perennial">
+  <meta property="og:url" content="https://anisbak.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anis Bakhtaoui",
+    "jobTitle": "Software Engineer",
+    "url": "https://anisbak.github.io/",
+    "sameAs": ["https://github.com/AnisBak"],
+    "knowsAbout": ["Android", "Kotlin", "Mobile security", "OWASP MASVS", "AI coding agents", "Model Context Protocol"]
+  }
+  </script>
+  <style>
+    :root { color-scheme: light dark; --fg: #1d2125; --muted: #5b636b; --accent: #2e7d4f; --bg: #fbfbf9; --card: #ffffff; --line: #e3e5e1; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e6e8e6; --muted: #9aa39e; --accent: #6fcf97; --bg: #121513; --card: #191d1a; --line: #2a302c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 8px; }
+    .tagline { color: var(--muted); font-size: 1.1rem; margin: 0 0 20px; }
+    h2 { font-size: 1.15rem; margin: 44px 0 12px; letter-spacing: .02em; }
+    a { color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 14px 0; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .label { display: inline-block; font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; margin-left: 6px; vertical-align: 2px; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin: 4px 0; }
+    .tags { color: var(--muted); font-size: .95rem; }
+    footer { margin-top: 56px; color: var(--muted); font-size: .9rem; }
+  </style>
 </head>
 <body>
-    <img src="Me.jpeg" alt="Profile Picture" height="300" width="400" >
-    <h1>Anis Bakhtaoui</h1>
-    <ul>
-        <li> My Homepage Lab </li>
-        <li><a href="Lab1/aboutme.html">About Me Lab</a></li>
-        <li><a href="Homework1/pie.html">Recipe Homework</a></li>
-        <li><a href="Homework2/tmnt.html">Movie Review</a></li>
-        <li><a href="Lab2/form.html">Grades Exercises</a></li>
-        <li><a href="Lab2/signup.html">HTML Forms Lab</a></li>
-        <li><a href="Tip Calculator/Tip Calculator.html">Tip Calculator</a></li>
-        <li><a href="Task List/task.html">Task List Lab</a></li>
-        <li><a href="Decorate My Text/Text Decorator.html">Decorate My Text</a></li>
-        <li><a href="Bank Account Application/bankAccount.html">Bank Accounts Lab</a></li>
-        <li><a href="Javascript and ASCII Animation/ascii.html">ASCII Animation</a></li>
-        <li><a href="Maze/maze.html">Mouse Maze</a></li>
-        <li><a href="">Simple Calculator Lab</a></li>
-        <li><a href="Fifteen Puzzle/puzzle.html">Fifteen puzzle</a></li>
-        <li><a href="">Number Quiz Lab</a></li>
-        <li> <a href="APOD/apod.html">APOD Lab using ajax </a></li>
-        <li> <a href="APOD (Promises)/apodP.html">APOD Lab using promises </a></li>
-    </ul>
-    <a href="http://validator.w3.org/check/referer"> 
-        <img src="http://mumstudents.org/cs472/2014-09/images/w3c-html.png" alt="html validator"/></a>
+<main>
+  <h1>Anis Bakhtaoui</h1>
+  <p class="tagline">Software engineer · Android reliability and security · AI coding agents</p>
+  <p>I build tools that keep Android apps secure and up to date, and AI coding agents that propose tested fixes, which engineers review and approve before anything is merged.</p>
+  <p><a href="https://github.com/AnisBak">GitHub: AnisBak</a></p>
 
+  <h2>Currently building</h2>
+  <div class="card">
+    <h3>Perennial <span class="label">private, in development</span></h3>
+    <p>An Android modernization and reliability platform.</p>
+    <ul>
+      <li><strong>Scanner:</strong> a Gradle plugin with security checks mapped to OWASP MASVS (manifest, network, storage, secrets, build settings), vulnerable and outdated dependencies, Google Play target-API deadlines and Android Lint results, reported as JSON, SARIF and HTML.</li>
+      <li><strong>Fix agent:</strong> an MCP server with deterministic Android tools (version bumps, usage search, binary API diffs, verify). The agent posts a plan, waits for approval, and opens a draft pull request only after the build, unit tests and a re-scan pass.</li>
+      <li><strong>Hosted service:</strong> a GitHub App that runs the fix agent on self-hosted Claude Managed Agents workers with warm Android builds, with no files in the app's repository; approval and path rules are enforced in code.</li>
+    </ul>
+  </div>
+
+  <h2>Open source</h2>
+  <div class="card">
+    <h3><a href="https://github.com/AnisBak/posguard">posguard</a></h3>
+    <p>An open-source Android toolkit that protects merchant apps built around certified payment engines: integrity signals, an outage-safe ledger and scrubbed telemetry. Kotlin.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/AnisBak/ppo-vs-sac">ppo-vs-sac</a></h3>
+    <p>A controlled comparison of PPO and a from-scratch SAC on MuJoCo locomotion tasks. Python, reinforcement learning.</p>
+  </div>
+
+  <h2>Focus areas</h2>
+  <p class="tags">Kotlin · Android · Gradle · OWASP Mobile Top 10 and MASVS · Model Context Protocol · AI agents · GitHub Apps and Actions</p>
+
+  <footer>© 2026 Anis Bakhtaoui</footer>
+</main>
 </body>
 </html>
